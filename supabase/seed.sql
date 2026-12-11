@@ -1,0 +1,8 @@
+-- Development Seed Reference SQL
+-- Recommended: run `npm run db:seed` (scripts/seed-dev.ts) so auth.users and public.profiles
+-- are provisioned together using Supabase Auth Admin API with valid password hashes.
+--
+-- Demo credentials created by `npm run db:seed` (for local development ONLY):
+--   Teacher:  teacher@edutrack.local   / TeacherPassword123!
+--   Student1: student1@edutrack.local  / StudentPassword123!
+--   Student2: student2@edutrack.local  / StudentPassword123!
